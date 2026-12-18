@@ -1,11 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maktab bufeti — Buyurtma</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <header class="top">
+    <div class="container top-inner">
+      <div>
+        <p class="eyebrow">MAKTAB BUFETI</p>
+        <h1>Bugungi buyurtmangiz</h1>
+        <p class="subtitle">Mahsulotlarni tanlang va buyurtma bering.</p>
+      </div>
+      <div class="clock">
+        <span>Joriy vaqt</span>
+        <strong id="clock">--:--:--</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Mahsulotlar</h2>
+          <p>Miqdorni + va − tugmalari bilan o‘zgartiring.</p>
+        </div>
+        <span class="count" id="product-count">5 ta mahsulot</span>
+      </div>
+
+      <div id="product-list" class="product-list"></div>
+
+      <div class="total-box">
+        <div class="total-line"><span>Jami summa</span><strong id="subtotal">0 so‘m</strong></div>
+        <div class="total-line discount-line"><span>Chegirma</span><strong id="discount">0 so‘m</strong></div>
+        <div class="total-line final-line"><span>To‘lov</span><strong id="total">0 so‘m</strong></div>
+        <p class="hint" id="discount-hint">50 000 so‘mdan oshgan buyurtmaga 10% chegirma.</p>
+      </div>
+
+      <form id="order-form" novalidate>
+        <h2>Buyurtmachi ma’lumotlari</h2>
+        <div class="form-grid">
+          <label>Ism-familiya
+            <input id="customer-name" type="text" placeholder="Masalan, Ali Valiyev">
+          </label>
+          <label>Telefon raqam
+            <input id="customer-phone" type="tel" placeholder="+998 90 123 45 67">
+          </label>
+        </div>
+        <p id="error-message" class="error" role="alert"></p>
+        <button class="submit-btn" type="submit">BUYURTMA BERISH</button>
+      </form>
+      <div id="success-message" class="success" aria-live="polite" hidden></div>
+    </section>
+
+    <aside class="side">
+      <section class="panel">
+        <h2>JavaScript imkoniyatlari</h2>
+        <ul class="feature-list">
+          <li>Mahsulotlar — obyektlar massivi</li>
+          <li>forEach() orqali sahifaga chiqarish</li>
+          <li>DOM va addEventListener</li>
+          <li>reduce() orqali jami hisoblash</li>
+          <li>Callback orqali summa formatlash</li>
+          <li>Date va setInterval orqali vaqt</li>
+        </ul>
+      </section>
+      <section class="panel">
+        <h2>Buyurtma qoidalari</h2>
+        <ul class="feature-list">
+          <li>Mahsulot soni 0 dan kam bo‘lmaydi.</li>
+          <li>Kamida bitta mahsulot tanlanishi kerak.</li>
+          <li>Ism va telefon raqam kiritilishi shart.</li>
+          <li>50 000 so‘mdan oshsa, 10% chegirma beriladi.</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+  <footer>© 2026 Maktab bufeti</footer>
+  <script src="script.js"></script>
 </body>
 </html>
